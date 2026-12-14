@@ -18,6 +18,7 @@ A PHP and MySQL student management project, built through class practice and lab
 
 ```
 web-technologies_final-lab/
+├── cookies/             # Cookies Learning
 ├── Registration.php     # Create an account
 ├── login.php            # Log in
 ├── logout.php           # Log out
@@ -52,10 +53,11 @@ web-technologies_final-lab/
 | Day 2 | Profile and student management |
 | Day 3 | Registration |
 | Lab Task 1 | Change password |
+| Day 4 | Cookies |
 
 ## 🎓 Course Information
 
 - **Course:** Web Technologies
 - **Course Instructor:** Tofayet Sultan Sir
 
-Special thanks to Tofayet Sultan Sir for the live class guidance and lab tasks.
+Special thanks to Tofayet Sultan Sir for the live class guidance.
